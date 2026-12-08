@@ -1,7 +1,7 @@
 var searchData=
 [
   ['fdc3action_0',['Fdc3Action',['../namespace_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_envelope.html#ad454c45ebb1726d0b61e2fbaa51c2eca',1,'Finos::Fdc3::Backplane::DTO::Envelope']]],
-  ['features_1',['Supported Features',['../dir_24e560c9ee445e554df8750a5f344b77.html#autotoc_md50',1,'']]],
+  ['features_1',['Supported Features',['../dir_24e560c9ee445e554df8750a5f344b77.html#autotoc_md54',1,'']]],
   ['finos_2',['Finos',['../namespace_finos.html',1,'']]],
   ['finos_3a_3afdc3_3',['Fdc3',['../namespace_finos_1_1_fdc3.html',1,'Finos']]],
   ['finos_3a_3afdc3_3a_3abackplane_4',['Backplane',['../namespace_finos_1_1_fdc3_1_1_backplane.html',1,'Finos::Fdc3']]],
@@ -24,5 +24,6 @@ var searchData=
   ['finsemble_20backplane_20bridge_21',['Finsemble-Backplane Bridge',['../md_docs_2_hello_world.html#autotoc_md14',1,'']]],
   ['finsemble_20backplane_20bridge_20service_20code_20snippet_22',['Finsemble Backplane Bridge Service (Code Snippet)',['../dir_ecd7043b2daba3434278d4d36a066ffc.html#autotoc_md32',1,'']]],
   ['finsemble_20backplane_20integration_23',['Finsemble-Backplane Integration',['../md_docs_2_quick_start.html#autotoc_md17',1,'']]],
-  ['fixes_24',['Fixes',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md41',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md43',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md45',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md47',1,'Bug Fixes']]]
+  ['fixes_24',['Fixes',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md45',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md47',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md49',1,'Bug Fixes'],['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md51',1,'Bug Fixes']]],
+  ['for_20maintainers_25',['CRA Escalation (For Maintainers)',['../md__s_e_c_u_r_i_t_y.html#autotoc_md38',1,'']]]
 ];

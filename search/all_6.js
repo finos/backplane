@@ -14,5 +14,5 @@ var searchData=
   ['displaymetadata_11',['DisplayMetadata',['../class_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_f_d_c3_1_1_display_metadata.html',1,'Finos.Fdc3.Backplane.DTO.FDC3.DisplayMetadata'],['../class_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_f_d_c3_1_1_channel.html#ac37f0b2035e564f63b0219f43f98864d',1,'Finos.Fdc3.Backplane.DTO.FDC3.Channel.DisplayMetadata'],['../class_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_f_d_c3_1_1_display_metadata.html#acaa723dd8312e8b9193fba0a090cb7a9',1,'Finos.Fdc3.Backplane.DTO.FDC3.DisplayMetadata.DisplayMetadata()']]],
   ['dispose_12',['Dispose',['../class_finos_1_1_fdc3_1_1_backplane_1_1_multi_host_1_1_nodes_repository.html#a293da82e22549fc4d9468aa0df2774f6',1,'Finos::Fdc3::Backplane::MultiHost::NodesRepository']]],
   ['document_13',['Changes to this Document',['../md__c_o_n_t_r_i_b_u_t_i_n_g.html#autotoc_md7',1,'']]],
-  ['dto_14',['Backplane DTO',['../dir_468d63b5fa73974615dca34cb2c6117e.html#autotoc_md54',1,'']]]
+  ['dto_14',['Backplane DTO',['../dir_468d63b5fa73974615dca34cb2c6117e.html#autotoc_md58',1,'']]]
 ];

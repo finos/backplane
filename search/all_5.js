@@ -8,14 +8,14 @@ var searchData=
   ['channelconfig_5',['ChannelConfig',['../class_finos_1_1_fdc3_1_1_backplane_1_1_models_1_1_config_1_1_channel_config.html',1,'Finos::Fdc3::Backplane::Models::Config']]],
   ['channelid_6',['ChannelId',['../class_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_envelope_1_1_envelope_data.html#a18cebda078232cde8f4a25c406077209',1,'Finos::Fdc3::Backplane::DTO::Envelope::EnvelopeData']]],
   ['channels_7',['Channels',['../class_finos_1_1_fdc3_1_1_backplane_1_1_config_1_1_config_repository.html#a95c4d6d6122a35eba9ee06da60280f48',1,'Finos.Fdc3.Backplane.Config.ConfigRepository.Channels'],['../interface_finos_1_1_fdc3_1_1_backplane_1_1_config_1_1_i_config_repository.html#a53867f03a34edad4cc482a99f6d9c1d3',1,'Finos.Fdc3.Backplane.Config.IConfigRepository.Channels']]],
-  ['client_20js_8',['Backplane Client JS',['../dir_58b40646ed0f1e956714fcb6dc418174.html#autotoc_md35',1,'']]],
+  ['client_20js_8',['Backplane Client JS',['../dir_58b40646ed0f1e956714fcb6dc418174.html#autotoc_md39',1,'']]],
   ['client_20js_9',['Backplane client JS',['../index.html#autotoc_md26',1,'']]],
-  ['client_20net_10',['Backplane Client .NET',['../dir_24e560c9ee445e554df8750a5f344b77.html#autotoc_md48',1,'']]],
+  ['client_20net_10',['Backplane Client .NET',['../dir_24e560c9ee445e554df8750a5f344b77.html#autotoc_md52',1,'']]],
   ['client_20net_11',['Backplane client .NET',['../index.html#autotoc_md27',1,'']]],
   ['client_20net_20v1_200_200_202023_2011_2017_12',['backplane-client-net-v1.0.0 (2023-11-17)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html',1,'']]],
-  ['client_20net_20v1_200_200_20alpha_201_202023_2001_2007_13',['backplane-client-net-v1.0.0-alpha.1 (2023-01-07)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md46',1,'']]],
-  ['client_20net_20v1_200_200_20beta_201_202023_2001_2009_14',['backplane-client-net-v1.0.0-beta.1 (2023-01-09)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md44',1,'']]],
-  ['client_20net_20v1_200_200_20beta_202_202023_2011_2017_15',['&lt;a href=&quot;https://github.com/finos/backplane/compare/backplane-client-net-v1.0.0-beta.1...backplane-client-net-v1.0.0-beta.2&quot;&gt;backplane-client-net-v1.0.0-beta.2&lt;/a&gt; (2023-11-17)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md42',1,'']]],
+  ['client_20net_20v1_200_200_20alpha_201_202023_2001_2007_13',['backplane-client-net-v1.0.0-alpha.1 (2023-01-07)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md50',1,'']]],
+  ['client_20net_20v1_200_200_20beta_201_202023_2001_2009_14',['backplane-client-net-v1.0.0-beta.1 (2023-01-09)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md48',1,'']]],
+  ['client_20net_20v1_200_200_20beta_202_202023_2011_2017_15',['&lt;a href=&quot;https://github.com/finos/backplane/compare/backplane-client-net-v1.0.0-beta.1...backplane-client-net-v1.0.0-beta.2&quot;&gt;backplane-client-net-v1.0.0-beta.2&lt;/a&gt; (2023-11-17)',['../md_src_2_finos_8_fdc3_8_backplane_8_client_2_c_h_a_n_g_e_l_o_g.html#autotoc_md46',1,'']]],
   ['code_20snippet_16',['Finsemble Backplane Bridge Service (Code Snippet)',['../dir_ecd7043b2daba3434278d4d36a066ffc.html#autotoc_md32',1,'']]],
   ['color_17',['Color',['../class_finos_1_1_fdc3_1_1_backplane_1_1_d_t_o_1_1_f_d_c3_1_1_display_metadata.html#a78eefd849247c0dfc703ffd013af8561',1,'Finos.Fdc3.Backplane.DTO.FDC3.DisplayMetadata.Color'],['../class_finos_1_1_fdc3_1_1_backplane_1_1_models_1_1_config_1_1_channel_config.html#a48072ae016e893b5d4bd9c0d4aecc577',1,'Finos.Fdc3.Backplane.Models.Config.ChannelConfig.Color']]],
   ['config_18',['Multi desktop interop through config',['../md_docs_2_quick_start.html#autotoc_md16',1,'']]],
@@ -26,5 +26,6 @@ var searchData=
   ['contribution_20and_20governance_20policies_23',['Backplane Contribution and Governance Policies',['../md__c_o_n_t_r_i_b_u_t_i_n_g.html',1,'']]],
   ['contribution_20process_24',['Contribution Process',['../md__c_o_n_t_r_i_b_u_t_i_n_g.html#autotoc_md1',1,'']]],
   ['contribution_20rules_25',['Contribution Rules',['../md__c_o_n_t_r_i_b_u_t_i_n_g.html#autotoc_md4',1,'']]],
-  ['currentnodeuri_26',['CurrentNodeUri',['../interface_finos_1_1_fdc3_1_1_backplane_1_1_multi_host_1_1_i_node_registration_client.html#ac6e790a9a676e9726280e301de4751ef',1,'Finos.Fdc3.Backplane.MultiHost.INodeRegistrationClient.CurrentNodeUri'],['../class_finos_1_1_fdc3_1_1_backplane_1_1_multi_host_1_1_node_registration_client.html#a7863bea69ef354065343cfe8faf4c87d',1,'Finos.Fdc3.Backplane.MultiHost.NodeRegistrationClient.CurrentNodeUri']]]
+  ['cra_20escalation_20for_20maintainers_26',['CRA Escalation (For Maintainers)',['../md__s_e_c_u_r_i_t_y.html#autotoc_md38',1,'']]],
+  ['currentnodeuri_27',['CurrentNodeUri',['../interface_finos_1_1_fdc3_1_1_backplane_1_1_multi_host_1_1_i_node_registration_client.html#ac6e790a9a676e9726280e301de4751ef',1,'Finos.Fdc3.Backplane.MultiHost.INodeRegistrationClient.CurrentNodeUri'],['../class_finos_1_1_fdc3_1_1_backplane_1_1_multi_host_1_1_node_registration_client.html#a7863bea69ef354065343cfe8faf4c87d',1,'Finos.Fdc3.Backplane.MultiHost.NodeRegistrationClient.CurrentNodeUri']]]
 ];
